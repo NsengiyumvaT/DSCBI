@@ -1,0 +1,11 @@
+tabula-py
+pdfplumber
+pandas
+numpy
+pathlib
+camelot-py[cv]
+sqlalchemy
+fastapi
+load_dotenv
+psycopg2
+uvicorn
